@@ -1,17 +1,17 @@
 
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Marshanda Aulia Header"/>
-
-<br/>
-
-### Hi, I'm Marshanda Aulia 👋
-
-AI & Data Enthusiast | Informatics Graduate
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FADADD,100:DDA0B8&height=200&section=header&text=Marshanda%20Aulia&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Analytics%20%7C%20Software%20Development&descAlignY=58&descSize=16" width="100%" />
 
 </div>
 
----
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=DDA0B8&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Data+Analytics+Enthusiast;Computer+Vision+Developer;Software+Developer" />
+
+</div>
+
+</div>
 
 ## 👩‍💻 About Me
 
