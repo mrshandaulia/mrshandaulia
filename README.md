@@ -26,32 +26,28 @@ I'm passionate about leveraging technology and data to solve real-world problems
 
 ---
 
-### 🛠️ Technical Skills
 
-**Programming Languages**
-- Python
-- JavaScript
-- SQL
+<h2 align="center">🛠️ Tech Stack</h2>
 
-**AI & Machine Learning**
-- PyTorch
-- Computer Vision
-- Machine Learning
-- PennyLane
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,sql" />
+</p>
 
-**Web Development**
-- React.js
-- Vite
-- Flask
+<h3 align="center">AI & Machine Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch" />
+</p>
 
-**Database & Tools**
-- PostgreSQL
-- Supabase
-- Convex
-- Git & GitHub
-- Kaggle
-- Power BI
-- Microsoft Excel
+<h3 align="center">Web Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,flask" />
+</p>
+
+<h3 align="center">Database & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,github,git,vscode" />
+</p>
 
 ---
 <h2 align="center">🚀 Featured Projects</h2>
@@ -109,26 +105,3 @@ Machine learning-based corn leaf disease detection.
 ---
 
 ⭐ Thanks for visiting my profile!
-
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,sql" />
-</p>
-
-<h3 align="center">AI & Machine Learning</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch" />
-</p>
-
-<h3 align="center">Web Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,flask" />
-</p>
-
-<h3 align="center">Database & Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,github,git,vscode" />
-</p>
