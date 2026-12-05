@@ -1,4 +1,17 @@
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Marshanda%20Aulia&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Analytics%20%7C%20Software%20Development&descAlignY=58&descSize=16" width="100%" />
+
+</div>
+
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Data+Analytics+Enthusiast;Computer+Vision+Developer;Software+Developer" />
+
+</div>
+
 # Hi, I'm Marshanda Aulia Saroinsong 👋
 
 ### Informatics Graduate | AI & Data Enthusiast
@@ -41,21 +54,43 @@ I'm passionate about leveraging technology and data to solve real-world problems
 - Microsoft Excel
 
 ---
+<h2 align="center">🚀 Featured Projects</h2>
 
-### 🚀 Featured Projects
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">Breast Tumor Detection</h3>
+<p align="center">
+AI-powered breast tumor image classification.
+</p>
+<p align="center">
+<b>React.js | Flask | PyTorch</b>
+</p>
+</td>
 
-**1. Breast Tumor Detection**
-- AI-powered web application for breast tumor image classification.
-- Built using Computer Vision and Machine Learning.
+<td width="50%">
+<h3 align="center">HeroSteps</h3>
+<p align="center">
+A fitness application concept that turns physical activity into food donations.
+</p>
+<p align="center">
+<b>React.js | Convex | Flask</b>
+</p>
+</td>
+</tr>
 
-**2. HeroSteps**
-- A mobile application concept that transforms physical activities into food donations.
-- Inspired by the United Nations Sustainable Development Goal: Zero Hunger.
-
-**3. ZeaScan**
-- Machine learning-based web application for corn leaf disease detection.
-- Involved dataset collection, preprocessing, and model training.
-
+<tr>
+<td colspan="2">
+<h3 align="center">ZeaScan</h3>
+<p align="center">
+Machine learning-based corn leaf disease detection.
+</p>
+<p align="center">
+<b>Python | Machine Learning | Data Analytics</b>
+</p>
+</td>
+</tr>
+</table>
 ---
 
 ### 📜 Certifications
@@ -74,3 +109,26 @@ I'm passionate about leveraging technology and data to solve real-world problems
 ---
 
 ⭐ Thanks for visiting my profile!
+
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,sql" />
+</p>
+
+<h3 align="center">AI & Machine Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch" />
+</p>
+
+<h3 align="center">Web Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,flask" />
+</p>
+
+<h3 align="center">Database & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,github,git,vscode" />
+</p>
